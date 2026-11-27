@@ -1,6 +1,5 @@
 {
-  "name": "خودسازی زهرا",
-  "description": "اپلیکیشن اختصاصی خودسازی زهرا و آکادمی جامع زبان انگلیسی Zahra English Academy - از صفر شروع کن، تا تسلط کامل ادامه بده!",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "name": "آکادمی خودسازی Learning",
+  "description": "اپلیکیشن آکادمی خودسازی Learning؛ آموزش زبان انگلیسی، رشد فردی، تمرین، بازی و پیگیری پیشرفت روزانه.",
+  "requestFramePermissions": []
 }
